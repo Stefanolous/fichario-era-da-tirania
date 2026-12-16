@@ -1,0 +1,51 @@
+[
+  {
+    "id": "leonidas-arsenius-despart",
+    "name": "Léonidas Arsenius Despart",
+    "birthDate": "27/04/2002",
+    "summary": "Nascido numa família aristocrática patrona de artes e de coleções (e no submundo, sendo mercenários), ele está numa jornada de descobrimento.",
+    "xp": "5.700",
+    "variationSign": ":( ",
+    "variationDescription": "-10 pontos de Herbologia",
+    "itemChest": "Varinha das Varinhas\nColar de Pérolas Incandescentes",
+    "spellChest": "Expecto Patronum\nRidikullus",
+    "image": ""
+  },
+  {
+    "id": "anellise-windsor",
+    "name": "Anellise Windsor",
+    "birthDate": "08/08/2002",
+    "summary": "Regente da Realeza, ela é herdeira da monarquia britânica. Divide responsabilidades entre ser a futura rainha e ser uma bruxa normal.",
+    "xp": "4.300",
+    "variationSign": ":)",
+    "variationDescription": "+10 pontos de Transfigurações",
+    "itemChest": "Anel dos Nibelungos",
+    "spellChest": "Wingardium Leviosa\nFlipendo\nAqua Erupto\nLacarnum Inflamarae\nDensaugeo",
+    "image": ""
+  },
+  {
+    "id": "vaelric-crown-jr",
+    "name": "Vaelric Crown Jr.",
+    "birthDate": "13/02/2002",
+    "summary": "Filho de um super vilão com poderes de metamorfamago que utiliza para se aproximar das pessoas. É ambíguo e pode ser bom ou mal, a depender do que lhe favorece.",
+    "xp": "8.800",
+    "variationSign": ":)",
+    "variationDescription": "+1.000 de Subtrama",
+    "itemChest": "Vazio",
+    "spellChest": "Rictumsempra\nKadabrus\nProtego\nCarpe Retratum",
+    "image": ""
+  },
+  {
+    "id": "jhanessa-almeida",
+    "name": "Jhanessa Almeida",
+    "birthDate": "13/09/2002",
+    "summary": "Nascida no Brasil, vive uma aventura em Hogwarts entre desventuras e muitas alergias.",
+    "xp": "2.450",
+    "variationSign": ":)",
+    "variationDescription": "+15 pontos da atividade Extracurricular de cuidado com Unicórnios",
+    "itemChest": "Adaga das Onças",
+    "spellChest": "Eletricus\nCara-de-vampiro\nIncarcerous",
+    "image": ""
+  }
+]
+
