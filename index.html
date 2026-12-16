@@ -23,7 +23,7 @@
     let people=[],selected=null;const $=id=>document.getElementById(id);const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function lines(text){return String(text||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean)}
     function listSection(title,text){const items=lines(text);return `<section class="section wide"><h3>${title}</h3><div class="listbox">${items.length?`<ul>${items.map(x=>`<li>${safe(x.replace(/^\*\s*/,''))}</li>`).join('')}</ul>`:'<span class="empty">Nenhuma entrada cadastrada.</span>'}</div></section>`}
-    const labels={summary:'Resumo do personagem',wand:'Varinha',appearance:'Aparência',personality:'Personalidade',history:'História',patronus:'Patrono ou magia marcante',skills:'Habilidades e talentos',relationships:'Relações importantes',secrets:'Segredos e observações'};
+    const labels={summary:'Resumo do personagem',wand:'Varinha',appearance:'Aparência',personality:'Personalidade',history:'História',patronus:'Patrono |Magia Marcante',skills:'Habilidades e talentos',relationships:'Relações importantes',secrets:'Segredos e observações'};
     function renderRoster(){const query=$('search').value.trim().toLocaleLowerCase('pt-BR');const list=people.filter(p=>[p.name,p.aliases].join(' ').toLocaleLowerCase('pt-BR').includes(query)).sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));$('count').textContent=`${people.length} ${people.length===1?'personagem':'personagens'}`;$('roster').innerHTML=list.length?list.map(p=>`<button class="person ${p.id===selected?'active':''}" data-id="${safe(p.id)}"><b>${safe(p.name)}</b><span>${safe([p.role,p.origin].filter(Boolean).join(' · ')||'Ficha de personagem')}</span></button>`).join(''):'<div class="message">Nenhum personagem encontrado.</div>';document.querySelectorAll('.person').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.id;render()}))}
     function renderSheet(){const p=people.find(x=>x.id===selected);const host=$('sheet');if(!p){host.innerHTML='<div class="placeholder"><div><div class="icon">✧</div><h2>Escolha um personagem</h2><p>Selecione um nome na lista para consultar a ficha.</p></div></div>';return}
       const facts=[['Nascimento',p.birthDate],['Idade',p.age],['Linhagem',p.blood],['Origem',p.origin],['Cargo / ocupação',p.role],['Vínculo',p.group],['Varinha',p.wand],['Também conhecido como',p.aliases]].filter(x=>x[1]);
@@ -38,4 +38,3 @@
   </script>
 </body>
 </html>
-
